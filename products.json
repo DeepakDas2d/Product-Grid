@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Camera", "category": "electronics", "price": 5000, "image": "images/camera.png" },
+  { "id": 2, "name": "T-Shirt", "category": "clothing", "price": 200, "image": "images/tshirt.png" },
+  { "id": 3, "name": "Headphones", "category": "electronics", "price": 500, "image": "images/headphone.png" },
+  { "id": 4, "name": "Coat", "category": "clothing", "price": 5000, "image": "images/coat.png" },
+  { "id": 5, "name": "Laptop", "category": "electronics", "price": 60000, "image": "images/laptop.png" },
+  { "id": 6, "name": "Printer", "category": "electronics", "price": 40000, "image": "images/printer.png" },
+  { "id": 7, "name": "Suit", "category": "clothing", "price":1000, "image": "images/suit.png" },
+  { "id": 8, "name": "Watch", "category": "electronics", "price":800, "image": "images/watch.png" }
+]
